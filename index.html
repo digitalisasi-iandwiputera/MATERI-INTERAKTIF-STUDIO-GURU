@@ -142,11 +142,39 @@
       max-width: 1280px;
       margin: 0 auto;
     }
+    .reading-title {
+      margin: 0 0 10px;
+      font-size: clamp(20px, 2.2vw, 26px);
+      font-weight: 700;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+      color: var(--text);
+      text-wrap: balance;
+    }
     .summary {
       margin: 0;
       color: #334155;
       font-size: 15px;
-      line-height: 1.6;
+      line-height: 1.65;
+    }
+    .summary + .summary {
+      margin-top: 10px;
+    }
+    .trigger-card {
+      background: #f8fafc;
+      border-color: #cbd5e1;
+    }
+    .trigger-list {
+      margin: 0;
+    }
+    .trigger-item {
+      margin: 0;
+      color: #1e293b;
+      font-size: 14.5px;
+      line-height: 1.65;
+    }
+    .trigger-item + .trigger-item {
+      margin-top: 6px;
     }
     .sections-grid {
       display: grid;
@@ -180,10 +208,17 @@
       border-radius: 6px;
       flex-shrink: 0;
     }
-    .body-text {
+    .body-stack {
       margin: 0 0 12px;
+    }
+    .body-text {
+      margin: 0;
       color: #334155;
       font-size: 14.5px;
+      line-height: 1.65;
+    }
+    .body-text + .body-text {
+      margin-top: 10px;
     }
     .keypoint {
       background: #f0f9ff;
@@ -702,7 +737,14 @@
     <section id="panel-material" class="material-stage">
       <div class="material-inner">
         <section class="card summary-card">
-          <p class="summary">Modul ini membahas konsep dasar berpikir komputasional termasuk dekomposisi, pengenalan pola, abtraksi, dan algoritma untuk membantu menyelesaikan persoalan sehari-hari secara terstruktur dan efisien.</p>
+          <h1 class="reading-title">Berpikir Komputasional untuk Penyelesaian Masalah</h1>
+          <p class="summary">Berpikir komputasional (computational thinking) adalah cara berpikir untuk menyelesaikan suatu masalah secara sistematis, efektif, dan efisien dengan menerapkan konsep ilmu komputer. Empat pilar utamanya meliputi dekomposisi, pengenalan pola, abstraksi, dan algoritma.</p>
+        </section>
+        <section class="card trigger-card">
+          <h2>Pertanyaan Pemantik</h2>
+          <div class="trigger-list">
+            <p class="trigger-item">Bayangkan kamarmu sangat berantakan, baju berserakan, buku menumpuk di kasur, dan sampah di lantai. Bagian mana yang akan kamu bereskan lebih dulu? Kenapa?</p>
+          </div>
         </section>
         <section class="card">
           <h2>Tujuan Pembelajaran</h2>
@@ -717,25 +759,33 @@
           <article class="card section-card">
         <div class="section-head">
           <span class="sec-num">01</span>
-          <h3>Pengenalan Berpikir Komputasional</h3>
+          <h3>Dekomposisi</h3>
         </div>
-        <p class="body-text">Berpikir komputasional (computational thinking) adalah cara berpikir untuk menyelesaikan suatu masalah secara sistematis, efektif, dan efisien dengan menerapkan konsep-konsep ilmu komputer. Empat pilar utamanya meliputi dekomposisi, pengenalan pola, abstraksi, dan algoritma.</p>
-        <div class="keypoint"><strong>Poin Kunci:</strong> Berpikir komputasional membantu kita memecahkan masalah rumit dengan cara yang logis dan terstruktur.</div>
+        <div class="body-stack"><p class="body-text">Dekomposisi adalah proses memecah masalah besar menjadi bagian-bagian kecil yang lebih mudah dikelola.</p></div>
+        <div class="keypoint"><strong>Poin Kunci:</strong> Dekomposisi mempermudah pembagian tugas</div>
       </article>
 <article class="card section-card">
         <div class="section-head">
           <span class="sec-num">02</span>
-          <h3>Dekomposisi dan Abstraksi</h3>
+          <h3>Abstraksi</h3>
         </div>
-        <p class="body-text">Dekomposisi adalah proses memecah masalah besar menjadi bagian-bagian kecil yang lebih mudah dikelola. Abstraksi adalah proses menyaring informasi yang penting saja dan membuang detail yang tidak relevan.</p>
-        <div class="keypoint"><strong>Poin Kunci:</strong> Dekomposisi mempermudah pembagian tugas, sementara abstraksi membantu fokus pada inti persoalan.</div>
+        <div class="body-stack"><p class="body-text">Abstraksi adalah proses menyaring informasi yang penting saja dan membuang detail yang tidak relevan.</p></div>
+        <div class="keypoint"><strong>Poin Kunci:</strong> Abstraksi membantu fokus pada inti persoalan.</div>
       </article>
 <article class="card section-card">
         <div class="section-head">
           <span class="sec-num">03</span>
-          <h3>Algoritma dan Optimasi Rute</h3>
+          <h3>Pengenalan Pola</h3>
         </div>
-        <p class="body-text">Algoritma adalah urutan langkah-langkah logis untuk menyelesaikan suatu masalah. Dalam kehidupan sehari-hari, algoritma membantu menyusun rute atau langkah pengerjaan yang paling cepat dan efisien.</p>
+        <div class="body-stack"><p class="body-text">Pengenalan Pola adalah kesamaan, kecenderungan, atau keteraturan dalam kumpulan data maupun kejadian sehingga solusi dari masalah serupa dapat diterapkan kembali.</p></div>
+        <div class="keypoint"><strong>Poin Kunci:</strong> mengamati kesamaan atau keteraturan akan menemukan solusi dari masalah serupa.</div>
+      </article>
+<article class="card section-card">
+        <div class="section-head">
+          <span class="sec-num">04</span>
+          <h3>Algoritma</h3>
+        </div>
+        <div class="body-stack"><p class="body-text">Algoritma adalah urutan langkah-langkah logis untuk menyelesaikan suatu masalah. Dalam kehidupan sehari-hari, algoritma membantu menyusun rute atau langkah pengerjaan yang paling cepat dan efisien.</p></div>
         <div class="keypoint"><strong>Poin Kunci:</strong> Urutan langkah yang tepat memastikan tujuan tercapai dengan cara yang paling efektif.</div>
       </article>
         </div>
@@ -755,8 +805,8 @@
                   <dd>Proses memfokuskan perhatian pada informasi yang penting dan mengabaikan detail yang tidak relevan.</dd>
                 </div>
 <div class="glossary-item">
-                  <dt>Optimasi</dt>
-                  <dd>Proses mencari cara terbaik atau paling efisien untuk melakukan sesuatu.</dd>
+                  <dt>Pengenalan Pola</dt>
+                  <dd>kesamaan atau keteraturan dalam kumpulan data maupun kejadian.</dd>
                 </div>
           </dl>
         </section>
